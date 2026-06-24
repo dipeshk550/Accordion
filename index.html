@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider With Accordion</title>
+    <link rel="stylesheet" href="style.css
+    ">
+</head>
+<body>
+    <div class="section">
+     <p class="section-title">
+        Slider With Accordion
+     </p>
+     <div class="two-col">
+    <!--left side slider-->
+     <div class="col-left">
+      <div class="slider">
+       
+        <input type="radio" name="slide" id="s1" checked />
+        <input type="radio" name="slide" id="s2">
+        <input type="radio" name="slide" id="s3">
+        <input type="radio" name="slide" id="s4">
+        <input type="radio" name="slide" id="s5">
+   
+        <!--all slide content-->
+        <div class="slides">
+
+        <!--image slide 1-->
+         <div class="slide">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Ice_Cream_Cone_2.jpg/400px-Ice_Cream_Cone_2.jpg"
+              alt="Ice cream on toy car"
+            />
+          </div>
+
+          <!--video slide-->
+            <div class="slide">
+            <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+            </div>
+
+            <div class="slide">
+            <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"> 
+            </video>
+            </div>
+
+           <!--vimeo video -->
+           
+        <div class="slide">
+         <iframe src="https://player.vimeo.com/video/76979871?autoplay=1&muted=0&loop=1&title=0&byline=0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>   
+
+        <div class="slide">
+         <iframe src="https://player.vimeo.com/video/76979871?autoplay=1&muted=0&loop=1&title=0&byline=0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>  
+
+          </div>
+       
+        <div class="dots">
+          <label for="s1"></label>
+          <label for="s2"></label>
+          <label for="s3"></label>
+          <label for="s4"></label>
+          <label for="s5"></label>
+
+        </div>
+
+      </div>
+     </div>
+<!--right side:accordion-->
+
+     <div class="col-right">
+        <h2 class="page-title">It's not magic,<br>It's science</h2>
+        <div class="accordion">
+
+          <div class="acc-item">
+            <input type="checkbox" name="" id="acc1" checked>
+            <label for="acc1">Lorem ipsum</label>
+            <div class="acc-body">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci magnam eius blanditiis eligendi ex dolorum maxime explicabo deleniti dignissimos, aut nulla consectetur reiciendis, alias tempora. Illum qui aliquid blanditiis itaque.</p>
+            </div>
+          </div>
+
+           <div class="acc-item">
+            <input type="checkbox" id="acc2">
+            <label for="acc2">Lorem ipsum</label>
+            <div class="acc-body">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci magnam eius blanditiis eligendi ex dolorum maxime explicabo deleniti dignissimos, aut nulla consectetur reiciendis, alias tempora. Illum qui aliquid blanditiis itaque.</p>
+            </div>
+          </div>
+
+           <div class="acc-item">
+            <input type="checkbox" id="acc3">
+            <label for="acc3">Lorem ipsum</label>
+            <div class="acc-body">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci magnam eius blanditiis eligendi ex dolorum maxime explicabo deleniti dignissimos, aut nulla consectetur reiciendis, alias tempora. Illum qui aliquid blanditiis itaque.</p>
+            </div>
+          </div>
+
+           <div class="acc-item">
+            <input type="checkbox" id="acc4">
+            <label for="acc4">Lorem ipsum</label>
+            <div class="acc-body">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci magnam eius blanditiis eligendi ex dolorum maxime explicabo deleniti dignissimos, aut nulla consectetur reiciendis, alias tempora. Illum qui aliquid blanditiis itaque.</p>
+            </div>
+          </div>
+        </div>
+
+        <!--footer-->
+        <div class="footer-note">
+          <strong>A friendly reminder</strong>
+          <p>alchohol will still probably affect your well-being and your sleep.
+            A healthy breakfast and coffee should have you up and running by mid morning
+          </p>
+        </div>
+     </div>
+     </div>
+    </div>
+</body>
+</html>
